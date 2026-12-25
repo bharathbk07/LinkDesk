@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+<title id="title">LinkDesk dashboard and mirror overview</title><desc id="desc">Illustration showing the LinkDesk device selector, wireless pairing, mirror settings and file transfer cards next to a mirrored phone with integrated navigation buttons.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#132031"/><stop offset="1" stop-color="#071018"/></linearGradient><linearGradient id="screen" x2="1" y2="1"><stop stop-color="#1d444c"/><stop offset="1" stop-color="#142234"/></linearGradient></defs>
+<rect width="1200" height="680" rx="28" fill="url(#bg)"/>
+<g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">
+<text x="42" y="47" fill="#8faac0" font-size="14" font-weight="600" letter-spacing="2">LINKDESK · EXPERIENCE OVERVIEW</text>
+<rect x="40" y="70" width="828" height="555" rx="18" fill="#edf2f7"/>
+<rect x="40" y="70" width="828" height="42" rx="18" fill="#dbe3ea"/><path d="M40 94h828v18H40z" fill="#dbe3ea"/>
+<circle cx="60" cy="91" r="6" fill="#f36c60"/><circle cx="77" cy="91" r="6" fill="#ecb84f"/><circle cx="94" cy="91" r="6" fill="#59bd70"/>
+<text x="454" y="96" text-anchor="middle" font-size="13" font-weight="600" fill="#344457">LinkDesk</text>
+<text x="65" y="150" fill="#12283c" font-size="30" font-weight="700">LinkDesk</text>
+<text x="65" y="172" font-size="12" fill="#5e7689" letter-spacing="1">YOUR ANDROID &amp; WEAR OS, ON YOUR MAC</text>
+<rect x="696" y="129" width="146" height="31" rx="15" fill="#d2eee2"/><circle cx="715" cy="144" r="5" fill="#148650"/><text x="728" y="149" font-size="13" fill="#166641" font-weight="600">Connected</text>
+<text x="65" y="201" font-size="13" fill="#08786e">Private by default · Local USB or Wi-Fi · No account or cloud relay</text>
+<g fill="#fff" stroke="#d5dfe9"><rect x="64" y="220" width="376" height="158" rx="15"/><rect x="64" y="392" width="376" height="194" rx="15"/><rect x="454" y="220" width="390" height="244" rx="15"/><rect x="454" y="478" width="390" height="108" rx="15"/></g>
+<g fill="#162e43" font-size="17" font-weight="700"><text x="82" y="246">Devices</text><text x="82" y="418">Wireless pairing</text><text x="472" y="246">Screen mirror</text><text x="472" y="504">Files</text></g>
+<rect x="82" y="260" width="340" height="55" rx="9" fill="#edf4fa"/>
+<rect x="97" y="270" width="19" height="32" rx="4" fill="#162e43"/><rect x="100" y="273" width="13" height="24" rx="2" fill="#80c8d1"/>
+<text x="129" y="281" fill="#203b51" font-size="14" font-weight="600">Android phone</text><text x="129" y="300" fill="#688296" font-size="12">Authorized · USB</text><circle cx="400" cy="287" r="9" fill="#1a7bc4"/><path d="m395 287 3 3 6-7" fill="none" stroke="white" stroke-width="2"/>
+<rect x="82" y="329" width="131" height="31" rx="7" fill="#1275c1"/><text x="147" y="349" fill="#fff" font-size="12" text-anchor="middle">Detect devices</text>
+<text x="82" y="438" font-size="12" fill="#688296">Pair with the temporary code shown on Android.</text>
+<rect x="82" y="449" width="340" height="26" rx="6" fill="#f3f6f9" stroke="#d9e2e9"/><text x="96" y="467" fill="#74899a" font-size="12">Phone IP</text>
+<rect x="82" y="484" width="164" height="26" rx="6" fill="#f3f6f9" stroke="#d9e2e9"/><rect x="255" y="484" width="167" height="26" rx="6" fill="#f3f6f9" stroke="#d9e2e9"/><text x="96" y="502" fill="#74899a" font-size="12">Pairing port</text><text x="269" y="502" fill="#74899a" font-size="12">6-digit code</text>
+<rect x="82" y="519" width="113" height="25" rx="6" fill="#1275c1"/><text x="138" y="536" fill="#fff" font-size="12" text-anchor="middle">Pair securely</text>
+<rect x="82" y="551" width="242" height="26" rx="6" fill="#f3f6f9" stroke="#d9e2e9"/><text x="96" y="569" fill="#74899a" font-size="12">Connection port</text><text x="342" y="569" fill="#1275c1" font-size="12" font-weight="600">Connect</text>
+<text x="472" y="265" font-size="12" fill="#688296">View the selected device in a resizable window.</text>
+<g font-size="13" fill="#334d60"><text x="472" y="293">Allow mouse and keyboard control</text><text x="472" y="324">Smooth trackpad scrolling</text><text x="472" y="355">Forward phone audio</text><text x="472" y="386">Sync clipboard while controlling</text></g>
+<g fill="#139b88"><rect x="784" y="280" width="40" height="20" rx="10"/><rect x="784" y="311" width="40" height="20" rx="10"/></g><g fill="#bfcbd4"><rect x="784" y="342" width="40" height="20" rx="10"/><rect x="784" y="373" width="40" height="20" rx="10"/></g><g fill="#fff"><circle cx="814" cy="290" r="7"/><circle cx="814" cy="321" r="7"/><circle cx="794" cy="352" r="7"/><circle cx="794" cy="383" r="7"/></g>
+<text x="472" y="417" fill="#61798d" font-size="12">Quality 1080p  ·  FPS 60</text>
+<rect x="472" y="429" width="143" height="25" rx="6" fill="#1275c1"/><text x="543" y="446" font-size="12" fill="#fff" text-anchor="middle">Start mirroring</text>
+<text x="472" y="525" font-size="12" fill="#688296">Copy one file to or from Downloads.</text><rect x="472" y="538" width="164" height="30" rx="7" fill="#e6eff7"/><rect x="645" y="538" width="180" height="30" rx="7" fill="#e6eff7"/><text x="554" y="557" text-anchor="middle" font-size="12" fill="#176eaa">Send file to phone</text><text x="735" y="557" text-anchor="middle" font-size="12" fill="#176eaa">Save to Mac</text>
+<text x="65" y="607" font-size="11" fill="#627b90">LinkDesk 0.4 · Powered by ADB + scrcpy</text>
+<rect x="902" y="70" width="258" height="555" rx="18" fill="#111c2a" stroke="#384b59"/>
+<rect x="902" y="70" width="258" height="40" rx="18" fill="#2b3a48"/><path d="M902 92h258v18H902z" fill="#2b3a48"/><circle cx="919" cy="90" r="5" fill="#f36c60"/><circle cx="933" cy="90" r="5" fill="#ecb84f"/><circle cx="947" cy="90" r="5" fill="#59bd70"/><text x="1048" y="94" font-size="12" fill="#d6e4ec" text-anchor="middle">Phone screen</text>
+<rect x="914" y="117" width="234" height="446" rx="14" fill="url(#screen)"/>
+<text x="936" y="151" fill="#c7e8e4" font-size="12">DEMO DISPLAY</text><text x="936" y="219" fill="#fff" font-size="38" font-weight="300">09:41</text><text x="937" y="244" font-size="13" fill="#afcbd2">Illustrative content</text>
+<g fill="#529a9e" opacity=".7"><rect x="936" y="300" width="48" height="48" rx="13"/><rect x="1007" y="300" width="48" height="48" rx="13"/><rect x="1078" y="300" width="48" height="48" rx="13"/><rect x="936" y="374" width="48" height="48" rx="13"/><rect x="1007" y="374" width="48" height="48" rx="13"/><rect x="1078" y="374" width="48" height="48" rx="13"/></g>
+<g stroke="#e2f8f5" stroke-width="2.5" fill="none"><rect x="949" y="313" width="22" height="22" rx="4"/><circle cx="1031" cy="324" r="11"/><path d="M1090 334l12-21 12 21z"/><path d="M949 388h22v20h-22zM949 394h22"/><path d="M1021 397h20m-10-10v20"/><circle cx="1102" cy="398" r="11"/></g>
+<rect x="914" y="568" width="234" height="45" rx="10" fill="#263242"/>
+<g stroke="#e6edf2" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M943 582v17m6-17v17m6-17v17"/><rect x="1022" y="582" width="18" height="18" rx="5"/><path d="m1118 582-10 9 10 9"/></g>
+<text x="1031" y="647" font-size="12" fill="#a6c1d0" text-anchor="middle">Integrated navigation strip</text>
+</g>
+</svg>
