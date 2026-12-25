@@ -1,0 +1,17 @@
+# Build output and local/private data
+build/
+build-linkdesk/
+backups/
+companion/
+.DS_Store
+*.apk
+*.app/
+*.class
+*.keystore
+*.jks
+*.pem
+*.p12
+*.key
+.env
+.env.*
+adbkey*
